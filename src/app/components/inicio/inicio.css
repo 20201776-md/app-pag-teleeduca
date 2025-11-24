@@ -1,0 +1,39 @@
+
+
+.contenido-inicio {
+  max-width: 750px;
+  backdrop-filter: blur(3px); /* Desenfoca ligeramente el fondo */
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.contenido-inicio:hover {
+  transform: scale(1.03);
+}
+
+.animate-fade-in {
+  opacity: 0;
+  animation: fadeIn 1.2s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .contenido-inicio {
+    padding: 2rem !important;
+  }
+
+  .display-4 {
+    font-size: 2rem;
+  }
+}
+
+.btn-primary {
+  font-weight: 600;
+  border-radius: 30px;
+  border-color: #790b73;
+  color: white;
+  background-color: #790b73;
+}

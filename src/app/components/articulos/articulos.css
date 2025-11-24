@@ -1,0 +1,122 @@
+/* -------------------------------------------------
+   RESETEO Y BASE
+--------------------------------------------------*/
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f1f1;
+}
+
+/* Fondo con blur */
+.fondo-telecom {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: url("https://images.unsplash.com/photo-1596367407372-96cb88503db6?fm=jpg&q=60&w=3000");
+  background-size: cover;
+  background-position: center;
+  filter: blur(4px) brightness(0.5);
+  z-index: -1;
+}
+
+/* -------------------------------------------------
+   TÍTULOS
+--------------------------------------------------*/
+h1, h2, h3, h4, h5, h6 {
+  color: #7c007c;
+  text-shadow: 1px 1px 2px rgba(240,240,240,0.7);
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 2.6rem;
+  border-bottom: 2px solid #7c007c;
+  padding-bottom: 6px;
+}
+
+h2 {
+  font-size: 1.9rem;
+  border-left: 5px solid #7c007c;
+  padding-left: 10px;
+  margin-top: 35px;
+}
+
+/* -------------------------------------------------
+   TARJETAS
+--------------------------------------------------*/
+.card {
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform .25s ease;
+  backdrop-filter: blur(2px);
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+}
+
+/* -------------------------------------------------
+   BOTONES
+--------------------------------------------------*/
+.btn-outline-primary {
+  border-color: #7c007c !important;
+  color: #7c007c !important;
+  transition: 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+  background: #7c007c !important;
+  color: #fff !important;
+}
+
+/* -------------------------------------------------
+   TABLAS (si las usas)
+--------------------------------------------------*/
+.tabla-iot {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.tabla-iot th, .tabla-iot td {
+  border: 1px solid #d9c9d9;
+  padding: 12px 15px;
+}
+
+.tabla-iot th {
+  background: #3d063d;
+  color: white;
+}
+
+.tabla-iot tr:nth-child(even) { background: #f3e9f2; }
+.tabla-iot tr:hover { background: #f9e2f8; }
+
+/* -------------------------------------------------
+   MULTIMEDIA
+--------------------------------------------------*/
+.video-container {
+  position: relative;
+  width: 90%;
+  max-width: 900px;
+  margin: 25px auto;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 500px;
+  border: none;
+}
+
+.imagen-ejemplo img {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}

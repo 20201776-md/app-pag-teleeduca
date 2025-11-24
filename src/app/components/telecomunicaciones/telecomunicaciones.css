@@ -1,0 +1,103 @@
+/* Fondo general para la sección */
+.fondo-telecom {
+  position: fixed;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(8px) brightness(0.65);
+  z-index: -1;
+  pointer-events: none; /* Permite clics en contenido */
+}
+
+/* Contenedor principal */
+.container {
+  padding-top: 40px;
+  padding-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Título principal */
+h1.text-primary {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #ffffff !important; /* Blanco para mejor contraste */
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* Subtítulo */
+p.lead {
+  font-size: 20px;
+  color: #f1f1f1;
+  margin-bottom: 30px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.6);
+}
+
+/* Tarjetas */
+.card {
+  border-radius: 12px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+  background: rgba(255,255,255,0.9); /* Fondo ligero sobre imagen */
+  backdrop-filter: blur(4px);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* Imagen de la tarjeta */
+.imagen-tarjeta, 
+.card-img-top {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Título tarjeta */
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ac0aac;
+}
+
+/* Texto tarjeta */
+.card-text {
+  font-size: 16px;
+  color: #444;
+}
+
+/* Botón */
+.btn-primary {
+  border-radius: 6px;
+  transition: all 0.3s;
+  background-color: #790b73;
+  border-color: #790b73;
+}
+
+.btn-primary:hover {
+  background-color: #ac0aac;
+  border-color: #ac0aac;
+  color: white;
+}
+
+/* Espaciado filas */
+.row.g-4 {
+  margin-top: 25px;
+}
+
+/* Versión móvil */
+@media (max-width: 767px) {
+  .card-title {
+    font-size: 18px;
+  }
+  .card-text {
+    font-size: 14px;
+  }
+  .btn-primary {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}

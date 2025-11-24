@@ -1,0 +1,52 @@
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navbar shadow-sm sticky-top">
+    
+    <div class="container">
+      <a class="navbar-brand" routerLink="/">InfoTelecom</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+          </li>
+
+          <!-- Dropdown funcional de Bootstrap -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">
+              Telecomunicaciones
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/fibra-optica">Fibra Óptica</a></li>
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/microondas">Microondas</a></li>
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/redes-moviles">Redes Móviles</a></li>
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/satelite">Satélites de Telecomunicaciones</a></li>
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/radio-enlace">Radioenlaces</a></li>
+              <li><a class="dropdown-item" routerLink="/telecomunicaciones/iot">Internet de las Cosas (IoT)</a></li>
+
+            </ul>
+          </li>            
+
+            
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/articulos" routerLinkActive="active">Artículos</a>
+          </li>
+          <!-- Dropdown funcional de Bootstrap -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">
+              Más
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" routerLink="/mas-informacion">Más información</a></li>
+              <li><a class="dropdown-item" routerLink="/contacto">Contacto</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>

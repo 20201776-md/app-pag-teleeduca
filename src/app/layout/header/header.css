@@ -1,0 +1,68 @@
+/* Estilo general del navbar */
+.custom-navbar {
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  background-color: #0a000fef !important; /* Fondo oscuro */
+  backdrop-filter: blur(2px); /* Efecto moderno */
+}
+
+/* Marca del sitio */
+.custom-navbar .navbar-brand {
+  font-weight: bold;
+  font-size: 28px;
+  color: #ffffff !important;
+}
+
+/* Enlaces del menú */
+.custom-navbar .nav-link {
+  color: #ffffff !important;
+  margin-right: 10px;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #ac0aac !important; /* Dorado */
+  transform: scale(1.05);
+}
+
+/* Enlace activo */
+.custom-navbar .nav-link.active {
+  font-weight: bold;
+  color: #ac0aac !important;
+}
+
+/* Dropdown */
+.custom-navbar .dropdown-menu {
+  background: rgba(0, 0, 0, 0.8) !important;
+  backdrop-filter: blur(3px);
+  border: none;
+  border-radius: 5px;
+  min-width: 160px;
+}
+
+.custom-navbar .dropdown-item {
+  color: #ffffff !important;
+  padding: 10px 20px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.custom-navbar .dropdown-item:hover,
+.custom-navbar .dropdown-item:focus {
+  background-color: #010105 !important;
+  color: #ac0aac !important;
+}
+
+/* Efecto sticky opcional */
+.custom-navbar.sticky-top {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .custom-navbar .nav-link {
+    margin-right: 0;
+    margin-top: 5px;
+  }
+}

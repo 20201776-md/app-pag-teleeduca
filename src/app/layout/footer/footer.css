@@ -1,0 +1,17 @@
+footer {
+  background: #0a000fef;        /* fondo oscuro */
+  color: azure;                  /* texto claro */
+  text-align: center;
+  padding: 15px 10px;            /* un poco más de espacio vertical */
+  width: 100%;
+  position: relative;
+  font-size: 0.95rem;            /* tamaño legible */
+  font-weight: 500;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.3); /* sombra sutil hacia arriba */
+  border-top: 2px solid #0a000fef; /* línea superior para separar del contenido */
+}
+
+footer p {
+  margin: 0;                      /* elimina márgenes por defecto */
+  line-height: 1.5;               /* mejor espaciado de texto */
+}

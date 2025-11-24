@@ -1,0 +1,46 @@
+body {
+  background-color: #f8f9fa;
+}
+
+h1 {
+  color: #6a006a;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 40px;
+}
+
+h3 {
+  color: #6a006a;
+  font-weight: 600;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(252, 248, 248, 0.18);
+}
+
+.btn-info {
+  background-color: #6a006a;
+  border: none;
+  font-weight: 500;
+  color: #fff;
+}
+
+.btn-info:hover {
+  background-color: #a300a3;
+}
+
+.container {
+  max-width: 900px;
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
